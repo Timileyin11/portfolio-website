@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Thomas Timileyin | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+<header class="hero">
+    <h1>THOMAS TIMILEYIN</h1>
+    <p>Web Technology Student | Frontend Enthusiast</p>
+    <button onclick="scrollToSection('contact')">Hire Me</button>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am Thomas Timileyin Philip, a postgraduate student passionate about
+        web technologies and interactive website development.
+    </p>
+</section>
+
+<section id="skills" class="alt">
+    <h2>Skills</h2>
+    <div class="cards">
+        <div class="card">HTML5</div>
+        <div class="card">CSS3</div>
+        <div class="card">JavaScript</div>
+        <div class="card">Responsive Design</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <button onclick="toggleProjects()">Toggle Project Details</button>
+    <div id="projectList">
+        <p><strong>Personal Portfolio Website:</strong> Academic profile website.</p>
+        <p><strong>Course Information Website:</strong> Student-focused web system.</p>
+    </div>
+</section>
+
+<section id="experience" class="alt">
+    <h2>Experience</h2>
+    <ul>
+        <li>IFT 603 Web Technologies Project</li>
+        <li>Frontend Practice Projects</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <form onsubmit="return validateForm()">
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="email" id="email" placeholder="Your Email">
+        <textarea placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2026 Thomas Timileyin | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
